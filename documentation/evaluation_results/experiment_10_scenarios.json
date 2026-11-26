@@ -1,0 +1,1502 @@
+{
+ "model_version": "frag-randomforest-20261101073532-b4096",
+ "n_scenarios": 10,
+ "scenarios": [
+  {
+   "seed": 200,
+   "variants": {
+    "usn_gap": true,
+    "log_clear": false,
+    "use_wiper": true
+   },
+   "n_targets": 41,
+   "n_wiped_content": 4,
+   "A": {
+    "classification": {
+     "accuracy": 0.8085106382978723,
+     "macro_precision": 1.0,
+     "macro_recall": 0.8138888888888889,
+     "macro_f1": 0.8832070707070707,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.07446808510638298,
+     "n_blocks": 94
+    },
+    "recovery_rate": 0.5365853658536586,
+    "recovery_rate_excluding_wiped": 0.5945945945945946,
+    "af": null,
+    "timeline": {
+     "accuracy": 0.8,
+     "n_events": 45,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 1.0038800239562988,
+    "peak_mem_mb": 157.894228
+   },
+   "B": {
+    "classification": {
+     "accuracy": 0.8085106382978723,
+     "macro_precision": 1.0,
+     "macro_recall": 0.8138888888888889,
+     "macro_f1": 0.8832070707070707,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.07446808510638298,
+     "n_blocks": 94
+    },
+    "recovery_rate": 0.5365853658536586,
+    "recovery_rate_excluding_wiped": 0.5945945945945946,
+    "af": {
+     "precision": 0.6666666666666666,
+     "recall": 0.6666666666666666,
+     "fpr": 0.043010752688172046,
+     "tp": 8,
+     "fp": 4,
+     "fn": 4,
+     "tn": 89,
+     "n_units": 105
+    },
+    "timeline": {
+     "accuracy": 0.8,
+     "n_events": 45,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 1.026134729385376,
+    "peak_mem_mb": 157.894228
+   },
+   "C": {
+    "classification": {
+     "accuracy": 0.8085106382978723,
+     "macro_precision": 1.0,
+     "macro_recall": 0.8138888888888889,
+     "macro_f1": 0.8832070707070707,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.07446808510638298,
+     "n_blocks": 94
+    },
+    "recovery_rate": 0.9024390243902439,
+    "recovery_rate_excluding_wiped": 1.0,
+    "recovery_carving_only": 0.5365853658536586,
+    "af": {
+     "precision": 0.6666666666666666,
+     "recall": 0.8333333333333334,
+     "fpr": 0.053763440860215055,
+     "tp": 10,
+     "fp": 5,
+     "fn": 2,
+     "tn": 88,
+     "n_units": 105
+    },
+    "timeline": {
+     "accuracy": 1.0,
+     "n_events": 45,
+     "mft_event_accuracy": 1.0,
+     "eventlog_event_accuracy": 1.0,
+     "unflagged_wrong_events": 0
+    },
+    "ransomware": {
+     "encrypted_files": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "ransom_notes": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "provenance_completeness": 1.0,
+    "seconds": 3.613948106765747,
+    "peak_mem_mb": 158.412848,
+    "audit_chain_valid": true,
+    "hash_verified_fraction": 1.0
+   }
+  },
+  {
+   "seed": 201,
+   "variants": {
+    "usn_gap": false,
+    "log_clear": true,
+    "use_wiper": false
+   },
+   "n_targets": 41,
+   "n_wiped_content": 19,
+   "A": {
+    "classification": {
+     "accuracy": 0.7878787878787878,
+     "macro_precision": 0.9,
+     "macro_recall": 0.712280701754386,
+     "macro_f1": 0.7822222222222223,
+     "macro_fpr": 0.007017543859649122,
+     "unknown_rate": 0.07575757575757576,
+     "n_blocks": 66
+    },
+    "recovery_rate": 0.2682926829268293,
+    "recovery_rate_excluding_wiped": 0.5,
+    "af": null,
+    "timeline": {
+     "accuracy": 0.782608695652174,
+     "n_events": 46,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 0.6410238742828369,
+    "peak_mem_mb": 292.080955
+   },
+   "B": {
+    "classification": {
+     "accuracy": 0.7878787878787878,
+     "macro_precision": 0.9,
+     "macro_recall": 0.712280701754386,
+     "macro_f1": 0.7822222222222223,
+     "macro_fpr": 0.007017543859649122,
+     "unknown_rate": 0.07575757575757576,
+     "n_blocks": 66
+    },
+    "recovery_rate": 0.2682926829268293,
+    "recovery_rate_excluding_wiped": 0.5,
+    "af": {
+     "precision": 0.7142857142857143,
+     "recall": 0.38461538461538464,
+     "fpr": 0.05128205128205128,
+     "tp": 10,
+     "fp": 4,
+     "fn": 16,
+     "tn": 74,
+     "n_units": 104
+    },
+    "timeline": {
+     "accuracy": 0.782608695652174,
+     "n_events": 46,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 0.6717898845672607,
+    "peak_mem_mb": 292.080955
+   },
+   "C": {
+    "classification": {
+     "accuracy": 0.7878787878787878,
+     "macro_precision": 0.9,
+     "macro_recall": 0.712280701754386,
+     "macro_f1": 0.7822222222222223,
+     "macro_fpr": 0.007017543859649122,
+     "unknown_rate": 0.07575757575757576,
+     "n_blocks": 66
+    },
+    "recovery_rate": 0.5121951219512195,
+    "recovery_rate_excluding_wiped": 0.9545454545454546,
+    "recovery_carving_only": 0.2682926829268293,
+    "af": {
+     "precision": 0.75,
+     "recall": 0.46153846153846156,
+     "fpr": 0.05128205128205128,
+     "tp": 12,
+     "fp": 4,
+     "fn": 14,
+     "tn": 74,
+     "n_units": 104
+    },
+    "timeline": {
+     "accuracy": 1.0,
+     "n_events": 46,
+     "mft_event_accuracy": 1.0,
+     "eventlog_event_accuracy": 1.0,
+     "unflagged_wrong_events": 0
+    },
+    "ransomware": {
+     "encrypted_files": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "ransom_notes": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "provenance_completeness": 1.0,
+    "seconds": 3.4825921058654785,
+    "peak_mem_mb": 292.574895,
+    "audit_chain_valid": true,
+    "hash_verified_fraction": 1.0
+   }
+  },
+  {
+   "seed": 202,
+   "variants": {
+    "usn_gap": true,
+    "log_clear": true,
+    "use_wiper": true
+   },
+   "n_targets": 41,
+   "n_wiped_content": 25,
+   "A": {
+    "classification": {
+     "accuracy": 0.8266666666666667,
+     "macro_precision": 1.0,
+     "macro_recall": 0.8095238095238096,
+     "macro_f1": 0.8765432098765432,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.14666666666666667,
+     "n_blocks": 75
+    },
+    "recovery_rate": 0.3170731707317073,
+    "recovery_rate_excluding_wiped": 0.8125,
+    "af": null,
+    "timeline": {
+     "accuracy": 0.7659574468085106,
+     "n_events": 47,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 0.6743721961975098,
+    "peak_mem_mb": 157.82845
+   },
+   "B": {
+    "classification": {
+     "accuracy": 0.8266666666666667,
+     "macro_precision": 1.0,
+     "macro_recall": 0.8095238095238096,
+     "macro_f1": 0.8765432098765432,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.14666666666666667,
+     "n_blocks": 75
+    },
+    "recovery_rate": 0.3170731707317073,
+    "recovery_rate_excluding_wiped": 0.8125,
+    "af": {
+     "precision": 0.8,
+     "recall": 0.48484848484848486,
+     "fpr": 0.05555555555555555,
+     "tp": 16,
+     "fp": 4,
+     "fn": 17,
+     "tn": 68,
+     "n_units": 105
+    },
+    "timeline": {
+     "accuracy": 0.7659574468085106,
+     "n_events": 47,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 0.6960179805755615,
+    "peak_mem_mb": 157.82845
+   },
+   "C": {
+    "classification": {
+     "accuracy": 0.8266666666666667,
+     "macro_precision": 1.0,
+     "macro_recall": 0.8095238095238096,
+     "macro_f1": 0.8765432098765432,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.14666666666666667,
+     "n_blocks": 75
+    },
+    "recovery_rate": 0.3902439024390244,
+    "recovery_rate_excluding_wiped": 1.0,
+    "recovery_carving_only": 0.3170731707317073,
+    "af": {
+     "precision": 0.8620689655172413,
+     "recall": 0.7575757575757576,
+     "fpr": 0.05555555555555555,
+     "tp": 25,
+     "fp": 4,
+     "fn": 8,
+     "tn": 68,
+     "n_units": 105
+    },
+    "timeline": {
+     "accuracy": 1.0,
+     "n_events": 47,
+     "mft_event_accuracy": 1.0,
+     "eventlog_event_accuracy": 1.0,
+     "unflagged_wrong_events": 0
+    },
+    "ransomware": {
+     "encrypted_files": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "ransom_notes": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "provenance_completeness": 1.0,
+    "seconds": 2.7171950340270996,
+    "peak_mem_mb": 158.289435,
+    "audit_chain_valid": true,
+    "hash_verified_fraction": 1.0
+   }
+  },
+  {
+   "seed": 203,
+   "variants": {
+    "usn_gap": false,
+    "log_clear": true,
+    "use_wiper": true
+   },
+   "n_targets": 41,
+   "n_wiped_content": 8,
+   "A": {
+    "classification": {
+     "accuracy": 0.864406779661017,
+     "macro_precision": 0.85,
+     "macro_recall": 0.7882543103448276,
+     "macro_f1": 0.810428849902534,
+     "macro_fpr": 0.013636363636363636,
+     "unknown_rate": 0.06779661016949153,
+     "n_blocks": 59
+    },
+    "recovery_rate": 0.43902439024390244,
+    "recovery_rate_excluding_wiped": 0.5454545454545454,
+    "af": null,
+    "timeline": {
+     "accuracy": 0.7659574468085106,
+     "n_events": 47,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 0.9382708072662354,
+    "peak_mem_mb": 157.88828
+   },
+   "B": {
+    "classification": {
+     "accuracy": 0.864406779661017,
+     "macro_precision": 0.85,
+     "macro_recall": 0.7882543103448276,
+     "macro_f1": 0.810428849902534,
+     "macro_fpr": 0.013636363636363636,
+     "unknown_rate": 0.06779661016949153,
+     "n_blocks": 59
+    },
+    "recovery_rate": 0.43902439024390244,
+    "recovery_rate_excluding_wiped": 0.5454545454545454,
+    "af": {
+     "precision": 0.6666666666666666,
+     "recall": 0.5333333333333333,
+     "fpr": 0.044444444444444446,
+     "tp": 8,
+     "fp": 4,
+     "fn": 7,
+     "tn": 86,
+     "n_units": 105
+    },
+    "timeline": {
+     "accuracy": 0.7659574468085106,
+     "n_events": 47,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 0.9674770832061768,
+    "peak_mem_mb": 157.88828
+   },
+   "C": {
+    "classification": {
+     "accuracy": 0.864406779661017,
+     "macro_precision": 0.85,
+     "macro_recall": 0.7882543103448276,
+     "macro_f1": 0.810428849902534,
+     "macro_fpr": 0.013636363636363636,
+     "unknown_rate": 0.06779661016949153,
+     "n_blocks": 59
+    },
+    "recovery_rate": 0.8048780487804879,
+    "recovery_rate_excluding_wiped": 1.0,
+    "recovery_carving_only": 0.43902439024390244,
+    "af": {
+     "precision": 0.75,
+     "recall": 0.8,
+     "fpr": 0.044444444444444446,
+     "tp": 12,
+     "fp": 4,
+     "fn": 3,
+     "tn": 86,
+     "n_units": 105
+    },
+    "timeline": {
+     "accuracy": 1.0,
+     "n_events": 47,
+     "mft_event_accuracy": 1.0,
+     "eventlog_event_accuracy": 1.0,
+     "unflagged_wrong_events": 0
+    },
+    "ransomware": {
+     "encrypted_files": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "ransom_notes": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "provenance_completeness": 1.0,
+    "seconds": 3.257575035095215,
+    "peak_mem_mb": 158.353011,
+    "audit_chain_valid": true,
+    "hash_verified_fraction": 1.0
+   }
+  },
+  {
+   "seed": 204,
+   "variants": {
+    "usn_gap": true,
+    "log_clear": true,
+    "use_wiper": false
+   },
+   "n_targets": 41,
+   "n_wiped_content": 21,
+   "A": {
+    "classification": {
+     "accuracy": 0.9305555555555556,
+     "macro_precision": 1.0,
+     "macro_recall": 0.87,
+     "macro_f1": 0.926046176046176,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.027777777777777776,
+     "n_blocks": 72
+    },
+    "recovery_rate": 0.2926829268292683,
+    "recovery_rate_excluding_wiped": 0.6,
+    "af": null,
+    "timeline": {
+     "accuracy": 0.782608695652174,
+     "n_events": 46,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 0.8203222751617432,
+    "peak_mem_mb": 291.251304
+   },
+   "B": {
+    "classification": {
+     "accuracy": 0.9305555555555556,
+     "macro_precision": 1.0,
+     "macro_recall": 0.87,
+     "macro_f1": 0.926046176046176,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.027777777777777776,
+     "n_blocks": 72
+    },
+    "recovery_rate": 0.2926829268292683,
+    "recovery_rate_excluding_wiped": 0.6,
+    "af": {
+     "precision": 0.7647058823529411,
+     "recall": 0.4642857142857143,
+     "fpr": 0.05263157894736842,
+     "tp": 13,
+     "fp": 4,
+     "fn": 15,
+     "tn": 72,
+     "n_units": 104
+    },
+    "timeline": {
+     "accuracy": 0.782608695652174,
+     "n_events": 46,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 0.8553981781005859,
+    "peak_mem_mb": 291.251304
+   },
+   "C": {
+    "classification": {
+     "accuracy": 0.9305555555555556,
+     "macro_precision": 1.0,
+     "macro_recall": 0.87,
+     "macro_f1": 0.926046176046176,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.027777777777777776,
+     "n_blocks": 72
+    },
+    "recovery_rate": 0.4878048780487805,
+    "recovery_rate_excluding_wiped": 1.0,
+    "recovery_carving_only": 0.2926829268292683,
+    "af": {
+     "precision": 0.8,
+     "recall": 0.5714285714285714,
+     "fpr": 0.05263157894736842,
+     "tp": 16,
+     "fp": 4,
+     "fn": 12,
+     "tn": 72,
+     "n_units": 104
+    },
+    "timeline": {
+     "accuracy": 1.0,
+     "n_events": 46,
+     "mft_event_accuracy": 1.0,
+     "eventlog_event_accuracy": 1.0,
+     "unflagged_wrong_events": 0
+    },
+    "ransomware": {
+     "encrypted_files": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "ransom_notes": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "provenance_completeness": 1.0,
+    "seconds": 3.2500128746032715,
+    "peak_mem_mb": 291.729078,
+    "audit_chain_valid": true,
+    "hash_verified_fraction": 1.0
+   }
+  },
+  {
+   "seed": 205,
+   "variants": {
+    "usn_gap": false,
+    "log_clear": false,
+    "use_wiper": true
+   },
+   "n_targets": 41,
+   "n_wiped_content": 21,
+   "A": {
+    "classification": {
+     "accuracy": 0.9384615384615385,
+     "macro_precision": 1.0,
+     "macro_recall": 0.9083333333333333,
+     "macro_f1": 0.948161543098252,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.046153846153846156,
+     "n_blocks": 65
+    },
+    "recovery_rate": 0.21951219512195122,
+    "recovery_rate_excluding_wiped": 0.45,
+    "af": null,
+    "timeline": {
+     "accuracy": 0.8,
+     "n_events": 45,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 0.5492048263549805,
+    "peak_mem_mb": 158.184201
+   },
+   "B": {
+    "classification": {
+     "accuracy": 0.9384615384615385,
+     "macro_precision": 1.0,
+     "macro_recall": 0.9083333333333333,
+     "macro_f1": 0.948161543098252,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.046153846153846156,
+     "n_blocks": 65
+    },
+    "recovery_rate": 0.21951219512195122,
+    "recovery_rate_excluding_wiped": 0.45,
+    "af": {
+     "precision": 0.6923076923076923,
+     "recall": 0.3103448275862069,
+     "fpr": 0.05263157894736842,
+     "tp": 9,
+     "fp": 4,
+     "fn": 20,
+     "tn": 72,
+     "n_units": 105
+    },
+    "timeline": {
+     "accuracy": 0.8,
+     "n_events": 45,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 0.5668842792510986,
+    "peak_mem_mb": 158.184201
+   },
+   "C": {
+    "classification": {
+     "accuracy": 0.9384615384615385,
+     "macro_precision": 1.0,
+     "macro_recall": 0.9083333333333333,
+     "macro_f1": 0.948161543098252,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.046153846153846156,
+     "n_blocks": 65
+    },
+    "recovery_rate": 0.4634146341463415,
+    "recovery_rate_excluding_wiped": 0.95,
+    "recovery_carving_only": 0.21951219512195122,
+    "af": {
+     "precision": 0.8214285714285714,
+     "recall": 0.7931034482758621,
+     "fpr": 0.06578947368421052,
+     "tp": 23,
+     "fp": 5,
+     "fn": 6,
+     "tn": 71,
+     "n_units": 105
+    },
+    "timeline": {
+     "accuracy": 1.0,
+     "n_events": 45,
+     "mft_event_accuracy": 1.0,
+     "eventlog_event_accuracy": 1.0,
+     "unflagged_wrong_events": 0
+    },
+    "ransomware": {
+     "encrypted_files": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "ransom_notes": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "provenance_completeness": 1.0,
+    "seconds": 2.876535177230835,
+    "peak_mem_mb": 158.64962,
+    "audit_chain_valid": true,
+    "hash_verified_fraction": 1.0
+   }
+  },
+  {
+   "seed": 206,
+   "variants": {
+    "usn_gap": true,
+    "log_clear": true,
+    "use_wiper": true
+   },
+   "n_targets": 41,
+   "n_wiped_content": 7,
+   "A": {
+    "classification": {
+     "accuracy": 0.7931034482758621,
+     "macro_precision": 0.9375,
+     "macro_recall": 0.7879464285714286,
+     "macro_f1": 0.8491582491582491,
+     "macro_fpr": 0.011111111111111112,
+     "unknown_rate": 0.05172413793103448,
+     "n_blocks": 58
+    },
+    "recovery_rate": 0.5365853658536586,
+    "recovery_rate_excluding_wiped": 0.6470588235294118,
+    "af": null,
+    "timeline": {
+     "accuracy": 0.7659574468085106,
+     "n_events": 47,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 8.950209617614746,
+    "peak_mem_mb": 157.876196
+   },
+   "B": {
+    "classification": {
+     "accuracy": 0.7931034482758621,
+     "macro_precision": 0.9375,
+     "macro_recall": 0.7879464285714286,
+     "macro_f1": 0.8491582491582491,
+     "macro_fpr": 0.011111111111111112,
+     "unknown_rate": 0.05172413793103448,
+     "n_blocks": 58
+    },
+    "recovery_rate": 0.5365853658536586,
+    "recovery_rate_excluding_wiped": 0.6470588235294118,
+    "af": {
+     "precision": 0.6666666666666666,
+     "recall": 0.5,
+     "fpr": 0.0449438202247191,
+     "tp": 8,
+     "fp": 4,
+     "fn": 8,
+     "tn": 85,
+     "n_units": 105
+    },
+    "timeline": {
+     "accuracy": 0.7659574468085106,
+     "n_events": 47,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 8.979706525802612,
+    "peak_mem_mb": 157.876196
+   },
+   "C": {
+    "classification": {
+     "accuracy": 0.7931034482758621,
+     "macro_precision": 0.9375,
+     "macro_recall": 0.7879464285714286,
+     "macro_f1": 0.8491582491582491,
+     "macro_fpr": 0.011111111111111112,
+     "unknown_rate": 0.05172413793103448,
+     "n_blocks": 58
+    },
+    "recovery_rate": 0.8048780487804879,
+    "recovery_rate_excluding_wiped": 0.9705882352941176,
+    "recovery_carving_only": 0.5365853658536586,
+    "af": {
+     "precision": 0.7647058823529411,
+     "recall": 0.8125,
+     "fpr": 0.0449438202247191,
+     "tp": 13,
+     "fp": 4,
+     "fn": 3,
+     "tn": 85,
+     "n_units": 105
+    },
+    "timeline": {
+     "accuracy": 1.0,
+     "n_events": 47,
+     "mft_event_accuracy": 1.0,
+     "eventlog_event_accuracy": 1.0,
+     "unflagged_wrong_events": 0
+    },
+    "ransomware": {
+     "encrypted_files": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "ransom_notes": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "provenance_completeness": 1.0,
+    "seconds": 10.266952276229858,
+    "peak_mem_mb": 158.355122,
+    "audit_chain_valid": true,
+    "hash_verified_fraction": 1.0
+   }
+  },
+  {
+   "seed": 207,
+   "variants": {
+    "usn_gap": false,
+    "log_clear": true,
+    "use_wiper": false
+   },
+   "n_targets": 41,
+   "n_wiped_content": 14,
+   "A": {
+    "classification": {
+     "accuracy": 0.8611111111111112,
+     "macro_precision": 1.0,
+     "macro_recall": 0.8287202380952381,
+     "macro_f1": 0.8961246612466125,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.041666666666666664,
+     "n_blocks": 72
+    },
+    "recovery_rate": 0.4634146341463415,
+    "recovery_rate_excluding_wiped": 0.7037037037037037,
+    "af": null,
+    "timeline": {
+     "accuracy": 0.782608695652174,
+     "n_events": 46,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 0.8727889060974121,
+    "peak_mem_mb": 291.331711
+   },
+   "B": {
+    "classification": {
+     "accuracy": 0.8611111111111112,
+     "macro_precision": 1.0,
+     "macro_recall": 0.8287202380952381,
+     "macro_f1": 0.8961246612466125,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.041666666666666664,
+     "n_blocks": 72
+    },
+    "recovery_rate": 0.4634146341463415,
+    "recovery_rate_excluding_wiped": 0.7037037037037037,
+    "af": {
+     "precision": 0.7647058823529411,
+     "recall": 0.65,
+     "fpr": 0.047619047619047616,
+     "tp": 13,
+     "fp": 4,
+     "fn": 7,
+     "tn": 80,
+     "n_units": 104
+    },
+    "timeline": {
+     "accuracy": 0.782608695652174,
+     "n_events": 46,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 0.9076027870178223,
+    "peak_mem_mb": 291.331711
+   },
+   "C": {
+    "classification": {
+     "accuracy": 0.8611111111111112,
+     "macro_precision": 1.0,
+     "macro_recall": 0.8287202380952381,
+     "macro_f1": 0.8961246612466125,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.041666666666666664,
+     "n_blocks": 72
+    },
+    "recovery_rate": 0.6585365853658537,
+    "recovery_rate_excluding_wiped": 1.0,
+    "recovery_carving_only": 0.4634146341463415,
+    "af": {
+     "precision": 0.7894736842105263,
+     "recall": 0.75,
+     "fpr": 0.047619047619047616,
+     "tp": 15,
+     "fp": 4,
+     "fn": 5,
+     "tn": 80,
+     "n_units": 104
+    },
+    "timeline": {
+     "accuracy": 1.0,
+     "n_events": 46,
+     "mft_event_accuracy": 1.0,
+     "eventlog_event_accuracy": 1.0,
+     "unflagged_wrong_events": 0
+    },
+    "ransomware": {
+     "encrypted_files": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "ransom_notes": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "provenance_completeness": 1.0,
+    "seconds": 3.922804117202759,
+    "peak_mem_mb": 291.837893,
+    "audit_chain_valid": true,
+    "hash_verified_fraction": 1.0
+   }
+  },
+  {
+   "seed": 208,
+   "variants": {
+    "usn_gap": true,
+    "log_clear": true,
+    "use_wiper": true
+   },
+   "n_targets": 41,
+   "n_wiped_content": 25,
+   "A": {
+    "classification": {
+     "accuracy": 0.8148148148148148,
+     "macro_precision": 1.0,
+     "macro_recall": 0.7114864864864865,
+     "macro_f1": 0.802579365079365,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.09259259259259259,
+     "n_blocks": 54
+    },
+    "recovery_rate": 0.2926829268292683,
+    "recovery_rate_excluding_wiped": 0.75,
+    "af": null,
+    "timeline": {
+     "accuracy": 0.7659574468085106,
+     "n_events": 47,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 0.8666191101074219,
+    "peak_mem_mb": 291.365882
+   },
+   "B": {
+    "classification": {
+     "accuracy": 0.8148148148148148,
+     "macro_precision": 1.0,
+     "macro_recall": 0.7114864864864865,
+     "macro_f1": 0.802579365079365,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.09259259259259259,
+     "n_blocks": 54
+    },
+    "recovery_rate": 0.2926829268292683,
+    "recovery_rate_excluding_wiped": 0.75,
+    "af": {
+     "precision": 0.7333333333333333,
+     "recall": 0.3235294117647059,
+     "fpr": 0.056338028169014086,
+     "tp": 11,
+     "fp": 4,
+     "fn": 23,
+     "tn": 67,
+     "n_units": 105
+    },
+    "timeline": {
+     "accuracy": 0.7659574468085106,
+     "n_events": 47,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 0.9014434814453125,
+    "peak_mem_mb": 291.365882
+   },
+   "C": {
+    "classification": {
+     "accuracy": 0.8148148148148148,
+     "macro_precision": 1.0,
+     "macro_recall": 0.7114864864864865,
+     "macro_f1": 0.802579365079365,
+     "macro_fpr": 0.0,
+     "unknown_rate": 0.09259259259259259,
+     "n_blocks": 54
+    },
+    "recovery_rate": 0.36585365853658536,
+    "recovery_rate_excluding_wiped": 0.9375,
+    "recovery_carving_only": 0.2926829268292683,
+    "af": {
+     "precision": 0.8571428571428571,
+     "recall": 0.7058823529411765,
+     "fpr": 0.056338028169014086,
+     "tp": 24,
+     "fp": 4,
+     "fn": 10,
+     "tn": 67,
+     "n_units": 105
+    },
+    "timeline": {
+     "accuracy": 1.0,
+     "n_events": 47,
+     "mft_event_accuracy": 1.0,
+     "eventlog_event_accuracy": 1.0,
+     "unflagged_wrong_events": 0
+    },
+    "ransomware": {
+     "encrypted_files": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "ransom_notes": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "provenance_completeness": 1.0,
+    "seconds": 3.192955732345581,
+    "peak_mem_mb": 291.844483,
+    "audit_chain_valid": true,
+    "hash_verified_fraction": 1.0
+   }
+  },
+  {
+   "seed": 209,
+   "variants": {
+    "usn_gap": false,
+    "log_clear": true,
+    "use_wiper": true
+   },
+   "n_targets": 41,
+   "n_wiped_content": 7,
+   "A": {
+    "classification": {
+     "accuracy": 0.8602150537634409,
+     "macro_precision": 0.9555555555555555,
+     "macro_recall": 0.76,
+     "macro_f1": 0.8307017543859649,
+     "macro_fpr": 0.011267605633802818,
+     "unknown_rate": 0.021505376344086023,
+     "n_blocks": 93
+    },
+    "recovery_rate": 0.5853658536585366,
+    "recovery_rate_excluding_wiped": 0.7058823529411765,
+    "af": null,
+    "timeline": {
+     "accuracy": 0.7659574468085106,
+     "n_events": 47,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 1.1758959293365479,
+    "peak_mem_mb": 291.540845
+   },
+   "B": {
+    "classification": {
+     "accuracy": 0.8602150537634409,
+     "macro_precision": 0.9555555555555555,
+     "macro_recall": 0.76,
+     "macro_f1": 0.8307017543859649,
+     "macro_fpr": 0.011267605633802818,
+     "unknown_rate": 0.021505376344086023,
+     "n_blocks": 93
+    },
+    "recovery_rate": 0.5853658536585366,
+    "recovery_rate_excluding_wiped": 0.7058823529411765,
+    "af": {
+     "precision": 0.6923076923076923,
+     "recall": 0.6,
+     "fpr": 0.044444444444444446,
+     "tp": 9,
+     "fp": 4,
+     "fn": 6,
+     "tn": 86,
+     "n_units": 105
+    },
+    "timeline": {
+     "accuracy": 0.7659574468085106,
+     "n_events": 47,
+     "mft_event_accuracy": 0.9230769230769231,
+     "eventlog_event_accuracy": 0.0,
+     "unflagged_wrong_events": 12
+    },
+    "provenance_completeness": 0.3333333333333333,
+    "seconds": 1.20389723777771,
+    "peak_mem_mb": 291.540845
+   },
+   "C": {
+    "classification": {
+     "accuracy": 0.8602150537634409,
+     "macro_precision": 0.9555555555555555,
+     "macro_recall": 0.76,
+     "macro_f1": 0.8307017543859649,
+     "macro_fpr": 0.011267605633802818,
+     "unknown_rate": 0.021505376344086023,
+     "n_blocks": 93
+    },
+    "recovery_rate": 0.8292682926829268,
+    "recovery_rate_excluding_wiped": 1.0,
+    "recovery_carving_only": 0.5853658536585366,
+    "af": {
+     "precision": 0.7333333333333333,
+     "recall": 0.7333333333333333,
+     "fpr": 0.044444444444444446,
+     "tp": 11,
+     "fp": 4,
+     "fn": 4,
+     "tn": 86,
+     "n_units": 105
+    },
+    "timeline": {
+     "accuracy": 1.0,
+     "n_events": 47,
+     "mft_event_accuracy": 1.0,
+     "eventlog_event_accuracy": 1.0,
+     "unflagged_wrong_events": 0
+    },
+    "ransomware": {
+     "encrypted_files": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "ransom_notes": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "provenance_completeness": 1.0,
+    "seconds": 4.157938241958618,
+    "peak_mem_mb": 291.953411,
+    "audit_chain_valid": true,
+    "hash_verified_fraction": 1.0
+   }
+  }
+ ],
+ "summary": {
+  "A": {
+   "classification.accuracy": {
+    "mean": 0.8485724394486667,
+    "sd": 0.053051016190078876,
+    "ci95": 0.03288136049603502,
+    "n": 10
+   },
+   "classification.macro_f1": {
+    "mean": 0.8605173101722989,
+    "sd": 0.05480151836678662,
+    "ci95": 0.033966332985820906,
+    "n": 10
+   },
+   "classification.macro_precision": {
+    "mean": 0.9643055555555555,
+    "sd": 0.053375634266332926,
+    "ci95": 0.03308256086419752,
+    "n": 10
+   },
+   "classification.macro_recall": {
+    "mean": 0.7990434196998398,
+    "sd": 0.062492652083562465,
+    "ci95": 0.0387333470512708,
+    "n": 10
+   },
+   "classification.macro_fpr": {
+    "mean": 0.0043032624240926685,
+    "sd": 0.005777652223885507,
+    "ci95": 0.0035810259489397972,
+    "n": 10
+   },
+   "classification.unknown_rate": {
+    "mean": 0.06461093351661207,
+    "sd": 0.03650817194727124,
+    "ci95": 0.02262799940623858,
+    "n": 10
+   },
+   "recovery_rate": {
+    "mean": 0.3951219512195122,
+    "sd": 0.13199807312261727,
+    "ci95": 0.08181325333290125,
+    "n": 10
+   },
+   "recovery_rate_excluding_wiped": {
+    "mean": 0.6309194020223432,
+    "sd": 0.11439728265186294,
+    "ci95": 0.07090417037753495,
+    "n": 10
+   },
+   "af.precision": null,
+   "af.recall": null,
+   "af.fpr": null,
+   "timeline.accuracy": {
+    "mean": 0.7777613320999075,
+    "sd": 0.013969275969573819,
+    "ci95": 0.008658246948152811,
+    "n": 10
+   },
+   "timeline.mft_event_accuracy": {
+    "mean": 0.9230769230769231,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "timeline.eventlog_event_accuracy": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "timeline.unflagged_wrong_events": {
+    "mean": 12,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "ransomware.encrypted_files.precision": null,
+   "ransomware.encrypted_files.recall": null,
+   "ransomware.ransom_notes.precision": null,
+   "ransomware.ransom_notes.recall": null,
+   "provenance_completeness": {
+    "mean": 0.3333333333333333,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "seconds": {
+    "mean": 1.6492587566375732,
+    "sd": 2.5718475715613955,
+    "ci95": 1.594047639697752,
+    "n": 10
+   },
+   "peak_mem_mb": {
+    "mean": 224.7242052,
+    "sd": 70.40318821280637,
+    "ci95": 43.63634814083752,
+    "n": 10
+   }
+  },
+  "B": {
+   "classification.accuracy": {
+    "mean": 0.8485724394486667,
+    "sd": 0.053051016190078876,
+    "ci95": 0.03288136049603502,
+    "n": 10
+   },
+   "classification.macro_f1": {
+    "mean": 0.8605173101722989,
+    "sd": 0.05480151836678662,
+    "ci95": 0.033966332985820906,
+    "n": 10
+   },
+   "classification.macro_precision": {
+    "mean": 0.9643055555555555,
+    "sd": 0.053375634266332926,
+    "ci95": 0.03308256086419752,
+    "n": 10
+   },
+   "classification.macro_recall": {
+    "mean": 0.7990434196998398,
+    "sd": 0.062492652083562465,
+    "ci95": 0.0387333470512708,
+    "n": 10
+   },
+   "classification.macro_fpr": {
+    "mean": 0.0043032624240926685,
+    "sd": 0.005777652223885507,
+    "ci95": 0.0035810259489397972,
+    "n": 10
+   },
+   "classification.unknown_rate": {
+    "mean": 0.06461093351661207,
+    "sd": 0.03650817194727124,
+    "ci95": 0.02262799940623858,
+    "n": 10
+   },
+   "recovery_rate": {
+    "mean": 0.3951219512195122,
+    "sd": 0.13199807312261727,
+    "ci95": 0.08181325333290125,
+    "n": 10
+   },
+   "recovery_rate_excluding_wiped": {
+    "mean": 0.6309194020223432,
+    "sd": 0.11439728265186294,
+    "ci95": 0.07090417037753495,
+    "n": 10
+   },
+   "af.precision": {
+    "mean": 0.7161646196940314,
+    "sd": 0.04775821325057016,
+    "ci95": 0.029600847246959758,
+    "n": 10
+   },
+   "af.recall": {
+    "mean": 0.49176238231004965,
+    "sd": 0.12589234662783702,
+    "ci95": 0.07802888484416706,
+    "n": 10
+   },
+   "af.fpr": {
+    "mean": 0.04929013023221854,
+    "sd": 0.004981092918228097,
+    "ci95": 0.0030873133762729836,
+    "n": 10
+   },
+   "timeline.accuracy": {
+    "mean": 0.7777613320999075,
+    "sd": 0.013969275969573819,
+    "ci95": 0.008658246948152811,
+    "n": 10
+   },
+   "timeline.mft_event_accuracy": {
+    "mean": 0.9230769230769231,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "timeline.eventlog_event_accuracy": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "timeline.unflagged_wrong_events": {
+    "mean": 12,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "ransomware.encrypted_files.precision": null,
+   "ransomware.encrypted_files.recall": null,
+   "ransomware.ransom_notes.precision": null,
+   "ransomware.ransom_notes.recall": null,
+   "provenance_completeness": {
+    "mean": 0.3333333333333333,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "seconds": {
+    "mean": 1.6776352167129516,
+    "sd": 2.572374880040915,
+    "ci95": 1.5943744688794133,
+    "n": 10
+   },
+   "peak_mem_mb": {
+    "mean": 224.7242052,
+    "sd": 70.40318821280637,
+    "ci95": 43.63634814083752,
+    "n": 10
+   }
+  },
+  "C": {
+   "classification.accuracy": {
+    "mean": 0.8485724394486667,
+    "sd": 0.053051016190078876,
+    "ci95": 0.03288136049603502,
+    "n": 10
+   },
+   "classification.macro_f1": {
+    "mean": 0.8605173101722989,
+    "sd": 0.05480151836678662,
+    "ci95": 0.033966332985820906,
+    "n": 10
+   },
+   "classification.macro_precision": {
+    "mean": 0.9643055555555555,
+    "sd": 0.053375634266332926,
+    "ci95": 0.03308256086419752,
+    "n": 10
+   },
+   "classification.macro_recall": {
+    "mean": 0.7990434196998398,
+    "sd": 0.062492652083562465,
+    "ci95": 0.0387333470512708,
+    "n": 10
+   },
+   "classification.macro_fpr": {
+    "mean": 0.0043032624240926685,
+    "sd": 0.005777652223885507,
+    "ci95": 0.0035810259489397972,
+    "n": 10
+   },
+   "classification.unknown_rate": {
+    "mean": 0.06461093351661207,
+    "sd": 0.03650817194727124,
+    "ci95": 0.02262799940623858,
+    "n": 10
+   },
+   "recovery_rate": {
+    "mean": 0.6219512195121951,
+    "sd": 0.2012092466790989,
+    "ci95": 0.12471078313535412,
+    "n": 10
+   },
+   "recovery_rate_excluding_wiped": {
+    "mean": 0.9812633689839572,
+    "sd": 0.02544450210704807,
+    "ci95": 0.01577066579509617,
+    "n": 10
+   },
+   "af.precision": {
+    "mean": 0.7794819960652137,
+    "sd": 0.05957801767283914,
+    "ci95": 0.03692683792749148,
+    "n": 10
+   },
+   "af.recall": {
+    "mean": 0.7218695258426496,
+    "sd": 0.11769769037232189,
+    "ci95": 0.07294978427589045,
+    "n": 10
+   },
+   "af.fpr": {
+    "mean": 0.051681188523107054,
+    "sd": 0.006731129696340538,
+    "ci95": 0.004171997409020995,
+    "n": 10
+   },
+   "timeline.accuracy": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "timeline.mft_event_accuracy": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "timeline.eventlog_event_accuracy": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "timeline.unflagged_wrong_events": {
+    "mean": 0,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "ransomware.encrypted_files.precision": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "ransomware.encrypted_files.recall": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "ransomware.ransom_notes.precision": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "ransomware.ransom_notes.recall": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "provenance_completeness": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "ci95": 0.0,
+    "n": 10
+   },
+   "seconds": {
+    "mean": 4.073850870132446,
+    "sd": 2.2196235857955426,
+    "ci95": 1.3757369515514388,
+    "n": 10
+   },
+   "peak_mem_mb": {
+    "mean": 225.1999796,
+    "sd": 70.40112576907208,
+    "ci95": 43.63506982496724,
+    "n": 10
+   }
+  }
+ },
+ "unknown_threshold": 0.5,
+ "configs": {
+  "A": "Baseline: signature carving + ML fragment classification",
+  "B": "Intermediate: A + anti-forensic indicators from the disk image only",
+  "C": "Integrated: full pipeline (USN/event-log sources, ransomware correlation, integrated timeline, provenance/audit)"
+ },
+ "limitations": [
+  "Scenarios are SYNTHETIC and benign; ground truth is authored by the same generator that the detection rules were developed against. Results show pipeline behaviour on controlled data, not field performance.",
+  "Classification metrics are identical for A, B and C because the same classifier is used; integration does not change them. They are measured on ALL whole blocks (including each file's first block, which carries header bytes and is easier) of intact deleted originals and encrypted copies, using the model's own unknown threshold. Scenario files are small, so few blocks per file exist.",
+  "Recovery for A and B is signature carving only; C additionally uses deleted-MFT run lists (an established technique), so C's recovery gain is not attributable to the integration claim.",
+  "Provenance completeness is a design-conformance check (fraction of required provenance fields present on reported findings), not detection performance. A and B score 2/6 by construction (offset and hash only).",
+  "Timeline accuracy: A and B use a file-system-only $SI timeline without event logs; C merges all sources and corrects flagged timestamps. Differences here reflect source coverage and timestamp-manipulation handling.",
+  "Anti-forensic units: every non-directory file record, zeroed MFT slot and four global units (log, journal, shadow-copy, wiper). Confidence threshold 0.5. Benign confounders (archive-extracted files) are included and produce false positives by design.",
+  "Timeline ground truth only contains events whose true time is recoverable from a second source ($FN or an event log). The hardest timestomp variant (both $SI and $FN altered) counts against anti-forensic recall but is NOT scored in timeline accuracy, so timeline accuracy for C is optimistic by design.",
+  "Small number of scenarios: use the 95% intervals; do not generalise."
+ ],
+ "classifier_note": "Training corpus: real files from the machine where `ml.train` was run plus synthetic additions with seeds disjoint from evaluation seeds."
+}

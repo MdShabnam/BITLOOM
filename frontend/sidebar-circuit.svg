@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="800" viewBox="0 0 260 800">
+  <defs>
+    <radialGradient id="sideGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00C878" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#00C878" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fine vertical bus traces -->
+  <g fill="none" stroke="#00C878" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.14">
+    <!-- Bus 1 -->
+    <path d="M24,0 L24,140 L38,154 L38,280 L24,294 L24,460 L40,476 L40,620 L24,636 L24,800"/>
+    <!-- Bus 2 -->
+    <path d="M42,0 L42,90 L60,108 L60,220 L42,238 L42,380 L58,396 L58,540 L42,556 L42,800"/>
+    <!-- Horizontal taps to navigation items -->
+    <path d="M38,154 L110,154 L126,170 L200,170"/>
+    <path d="M60,220 L130,220 L146,236 L240,236"/>
+    <path d="M40,476 L120,476 L136,492 L220,492"/>
+    <path d="M58,540 L140,540 L156,556 L240,556"/>
+    <path d="M24,294 L80,294 L96,310 L160,310"/>
+    <path d="M42,380 L90,380 L106,396 L180,396"/>
+    <path d="M24,636 L90,636 L106,652 L170,652"/>
+  </g>
+
+  <!-- Accent nodes -->
+  <g>
+    <!-- Node glow -->
+    <circle cx="200" cy="170" r="5" fill="url(#sideGlow)" opacity="0.7"/>
+    <circle cx="240" cy="236" r="5" fill="url(#sideGlow)" opacity="0.7"/>
+    <circle cx="220" cy="492" r="5" fill="url(#sideGlow)" opacity="0.7"/>
+    <circle cx="240" cy="556" r="5" fill="url(#sideGlow)" opacity="0.7"/>
+    <circle cx="160" cy="310" r="4" fill="url(#sideGlow)" opacity="0.6"/>
+    <circle cx="180" cy="396" r="4" fill="url(#sideGlow)" opacity="0.6"/>
+    <circle cx="170" cy="652" r="4" fill="url(#sideGlow)" opacity="0.6"/>
+
+    <!-- Sharp node centers -->
+    <circle cx="200" cy="170" r="2" fill="#00C878" opacity="0.9"/>
+    <circle cx="240" cy="236" r="2" fill="#00C878" opacity="0.9"/>
+    <circle cx="220" cy="492" r="2" fill="#00C878" opacity="0.9"/>
+    <circle cx="240" cy="556" r="2" fill="#00C878" opacity="0.9"/>
+    <circle cx="160" cy="310" r="1.8" fill="#00C878" opacity="0.8"/>
+    <circle cx="180" cy="396" r="1.8" fill="#00C878" opacity="0.8"/>
+    <circle cx="170" cy="652" r="1.8" fill="#00C878" opacity="0.8"/>
+  </g>
+</svg>

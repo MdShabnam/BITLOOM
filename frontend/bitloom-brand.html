@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>BITLOOM – Brand Reference</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #F7FAF8;
+    color: #202B26;
+    min-height: 100vh;
+  }
+
+  /* ── Header ── */
+  header {
+    background: #003F2D;
+    color: #fff;
+    padding: 40px 60px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    border-bottom: 2px solid #00C878;
+    background-image: radial-gradient(circle at 100% 0%, rgba(0,200,120,0.15), transparent 400px), url('circuit-pattern.svg');
+  }
+  header img { width: 72px; height: 72px; filter: drop-shadow(0 0 10px rgba(0,200,120,0.4)); }
+  .brand-title h1 { font-size: 2.4rem; font-weight: 700; letter-spacing: -0.5px; }
+  .brand-title p  { font-size: 0.95rem; color: #DDF7E9; margin-top: 4px; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.85; }
+
+  /* ── Layout ── */
+  main { max-width: 960px; margin: 0 auto; padding: 60px 40px; }
+  section { margin-bottom: 60px; }
+  h2 {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #66756D;
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #E1EBE5;
+  }
+
+  /* ── Logo sizes ── */
+  .logo-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .logo-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .logo-item span {
+    font-size: 0.72rem;
+    color: #66756D;
+    letter-spacing: 0.06em;
+  }
+  .logo-on-dark {
+    background: #103D2B;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .logo-on-light {
+    background: #FFFFFF;
+    border: 1px solid #E1EBE5;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* ── Colors ── */
+  .color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 16px;
+  }
+  .swatch {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #E1EBE5;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  }
+  .swatch-block { height: 72px; }
+  .swatch-info { padding: 10px 12px; background: #fff; }
+  .swatch-name { font-size: 0.78rem; font-weight: 600; color: #202B26; }
+  .swatch-hex  { font-size: 0.72rem; color: #66756D; font-family: ui-monospace, monospace; margin-top: 2px; }
+
+  /* ── Typography ── */
+  .type-row { display: flex; flex-direction: column; gap: 12px; }
+  .type-sample { display: flex; align-items: baseline; gap: 20px; }
+  .type-label { font-size: 0.72rem; color: #66756D; min-width: 120px; font-family: ui-monospace, monospace; }
+
+  /* ── Buttons ── */
+  .btn-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .btn {
+    padding: 9px 20px; border-radius: 8px; font-size: 0.875rem; font-weight: 500;
+    border: none; cursor: pointer; letter-spacing: 0.01em; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.85; }
+  .btn-primary   { background: #087A46; color: #fff; }
+  .btn-secondary { background: #DDF3E6; color: #087A46; }
+  .btn-ghost     { background: transparent; color: #087A46; border: 1.5px solid #087A46; }
+  .btn-danger    { background: #D94B4B; color: #fff; }
+
+  /* ── Badges ── */
+  .badge-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .badge {
+    padding: 3px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;
+    border: 1px solid transparent; letter-spacing: 0.03em;
+  }
+  .b-ok   { background: #DDF3E6; color: #16864B; border-color: rgba(22,134,75,.3); }
+  .b-warn { background: #FEF3CD; color: #92680D; border-color: rgba(217,154,37,.3); }
+  .b-bad  { background: #FEE2E2; color: #991B1B; border-color: rgba(217,75,75,.3); }
+  .b-info { background: #DBEAFE; color: #1E40AF; border-color: rgba(37,99,235,.3); }
+  .b-mut  { background: #F3F4F6; color: #66756D; border-color: #E1EBE5; }
+
+  /* ── Footer ── */
+  footer {
+    text-align: center;
+    padding: 32px;
+    font-size: 0.78rem;
+    color: #66756D;
+    border-top: 1px solid #E1EBE5;
+    margin-top: 20px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="bitloom-logo.svg" alt="BITLOOM Logo"/>
+  <div class="brand-title">
+    <h1>BITLOOM</h1>
+    <p>Digital Forensics Investigation Platform — Brand Reference</p>
+  </div>
+</header>
+
+<main>
+
+  <!-- Logo sizes -->
+  <section>
+    <h2>Logo Sizes</h2>
+    <div class="logo-row">
+      <div class="logo-item">
+        <div class="logo-on-dark"><img src="bitloom-logo.svg" width="256" height="256" alt="256px"/></div>
+        <span>256 × 256 — on dark</span>
+      </div>
+      <div class="logo-item">
+        <div class="logo-on-dark"><img src="bitloom-logo.svg" width="96" height="96" alt="96px"/></div>
+        <span>96 × 96 — on dark</span>
+      </div>
+      <div class="logo-item">
+        <div class="logo-on-dark"><img src="bitloom-logo.svg" width="48" height="48" alt="48px"/></div>
+        <span>48 × 48 — on dark</span>
+      </div>
+      <div class="logo-item">
+        <div class="logo-on-dark"><img src="bitloom-logo.svg" width="32" height="32" alt="32px"/></div>
+        <span>32 × 32 — on dark</span>
+      </div>
+      <div class="logo-item">
+        <div class="logo-on-dark"><img src="bitloom-logo.svg" width="20" height="20" alt="20px"/></div>
+        <span>20 × 20 — on dark</span>
+      </div>
+      <div class="logo-item">
+        <div class="logo-on-light"><img src="bitloom-logo.svg" width="96" height="96" alt="96px light"/></div>
+        <span>96 × 96 — on light</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Colors -->
+  <section>
+    <h2>Brand Colors — White & Emerald Cybersecurity Palette</h2>
+    <div class="color-grid">
+      <div class="swatch">
+        <div class="swatch-block" style="background:#003F2D;"></div>
+        <div class="swatch-info"><div class="swatch-name">Sidebar / Deep Forest</div><div class="swatch-hex">#003F2D</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-block" style="background:#008F55;"></div>
+        <div class="swatch-info"><div class="swatch-name">Primary Deep Emerald</div><div class="swatch-hex">#008F55</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-block" style="background:#005C38;"></div>
+        <div class="swatch-info"><div class="swatch-name">Dark Green</div><div class="swatch-hex">#005C38</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-block" style="background:#00C878;"></div>
+        <div class="swatch-info"><div class="swatch-name">Accent Green (Glow)</div><div class="swatch-hex">#00C878</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-block" style="background:#DDF7E9; border:1px solid #D5E9DF;"></div>
+        <div class="swatch-info"><div class="swatch-name">Light Green Surface</div><div class="swatch-hex">#DDF7E9</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-block" style="background:#D5E9DF;"></div>
+        <div class="swatch-info"><div class="swatch-name">Soft Mint Border</div><div class="swatch-hex">#D5E9DF</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-block" style="background:#FFFFFF; border:1px solid #D5E9DF;"></div>
+        <div class="swatch-info"><div class="swatch-name">Primary BG / Card</div><div class="swatch-hex">#FFFFFF</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-block" style="background:#F7FAF9; border:1px solid #D5E9DF;"></div>
+        <div class="swatch-info"><div class="swatch-name">Secondary Soft White</div><div class="swatch-hex">#F7FAF9</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-block" style="background:#14251E;"></div>
+        <div class="swatch-info"><div class="swatch-name">Primary Text Charcoal</div><div class="swatch-hex">#14251E</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch-block" style="background:#64766D;"></div>
+        <div class="swatch-info"><div class="swatch-name">Muted Grey-Green</div><div class="swatch-hex">#64766D</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Typography -->
+  <section>
+    <h2>Typography</h2>
+    <div class="type-row">
+      <div class="type-sample">
+        <span class="type-label">Display / H1</span>
+        <span style="font-size:2rem;font-weight:700;letter-spacing:-0.5px;color:#202B26;">BITLOOM</span>
+      </div>
+      <div class="type-sample">
+        <span class="type-label">Heading / H2</span>
+        <span style="font-size:1.35rem;font-weight:600;color:#202B26;">Investigation Report</span>
+      </div>
+      <div class="type-sample">
+        <span class="type-label">Subheading / H3</span>
+        <span style="font-size:1.05rem;font-weight:600;color:#202B26;">Artifact Analysis</span>
+      </div>
+      <div class="type-sample">
+        <span class="type-label">Body</span>
+        <span style="font-size:0.9rem;color:#202B26;">The forensic investigation identified 14 anomalous registry entries.</span>
+      </div>
+      <div class="type-sample">
+        <span class="type-label">Caption / Muted</span>
+        <span style="font-size:0.78rem;color:#66756D;">Last updated 17 Nov 2026 — Case #FX-2026-001</span>
+      </div>
+      <div class="type-sample">
+        <span class="type-label">Monospace</span>
+        <span style="font-size:0.82rem;font-family:ui-monospace,monospace;color:#087A46;background:#EDF8F1;padding:3px 8px;border-radius:5px;">HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Buttons -->
+  <section>
+    <h2>Buttons</h2>
+    <div class="btn-row">
+      <button class="btn btn-primary">Primary Action</button>
+      <button class="btn btn-secondary">Secondary</button>
+      <button class="btn btn-ghost">Ghost / Outline</button>
+      <button class="btn btn-danger">Danger</button>
+    </div>
+  </section>
+
+  <!-- Badges -->
+  <section>
+    <h2>Status Badges</h2>
+    <div class="badge-row">
+      <span class="badge b-ok">Clean</span>
+      <span class="badge b-ok">Safe</span>
+      <span class="badge b-warn">Suspicious</span>
+      <span class="badge b-warn">Warning</span>
+      <span class="badge b-bad">Malicious</span>
+      <span class="badge b-bad">Critical</span>
+      <span class="badge b-info">Info</span>
+      <span class="badge b-info">Analyzing</span>
+      <span class="badge b-mut">Unknown</span>
+      <span class="badge b-mut">N/A</span>
+    </div>
+  </section>
+
+</main>
+
+<footer>BITLOOM Brand Reference — Internal Design Document — Not for distribution</footer>
+
+</body>
+</html>

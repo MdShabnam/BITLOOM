@@ -1,0 +1,1181 @@
+{
+ "version": "frag-svmrbf-20261105140705-b4096",
+ "algorithm": "svm_rbf",
+ "block_size": 4096,
+ "feature_version": "fv1",
+ "model_sha256": "81ec47312ad7ce25067db0e3387d2494075c15523391f70810d85ec23b7355f9",
+ "created_utc": "2026-11-05T14:07:05.125075+00:00",
+ "unknown_threshold": 0.3,
+ "dataset": {
+  "n_blocks": 1476,
+  "roots": [
+   "C:\\Users\\mdsha\\Downloads\\Anti_Forensics_Ransomware_Forensic_Investigation_System\\Anti_Forensics_Ransomware_Forensic_Investigation_System\\.venv",
+   "C:\\Users\\mdsha\\AppData\\Local\\Programs\\Python\\Python313\\Lib",
+   "C:\\WINDOWS\\System32"
+  ],
+  "files_per_class": {
+   "text": 120,
+   "jpeg": 2,
+   "png": 11,
+   "pdf": 0,
+   "zip": 4,
+   "executable": 120,
+   "sqlite": 0,
+   "gzip": 3
+  },
+  "class_counts": {
+   "encrypted": 200,
+   "executable": 589,
+   "gzip": 13,
+   "jpeg": 10,
+   "png": 39,
+   "sqlite": 99,
+   "text": 472,
+   "zip": 54
+  },
+  "provenance_counts": {
+   "real": 1143,
+   "simulated-encryption": 200,
+   "synthetic": 133
+  },
+  "split": "by source file 60/20/20",
+  "n_train": 887,
+  "n_val": 303,
+  "n_test": 286,
+  "notes": "Real files from this machine; sqlite/zip augmented with synthetic files; 'encrypted' = benign keystream XOR of real blocks."
+ },
+ "candidates_validation": {
+  "random_forest": {
+   "validation": {
+    "accuracy": 0.8976897689768977,
+    "macro_precision": 0.5655871388630009,
+    "macro_recall": 0.5318439271895457,
+    "macro_f1": 0.5227131003916718,
+    "per_class": {
+     "encrypted": {
+      "precision": 0.5517241379310345,
+      "recall": 1.0,
+      "f1": 0.7111111111111111,
+      "support": 32,
+      "fpr": 0.0959409594095941
+     },
+     "executable": {
+      "precision": 0.972972972972973,
+      "recall": 0.9908256880733946,
+      "f1": 0.9818181818181818,
+      "support": 109,
+      "fpr": 0.015463917525773196
+     },
+     "gzip": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0,
+      "fpr": 0.0
+     },
+     "jpeg": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5,
+      "fpr": 0.0
+     },
+     "png": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 4,
+      "fpr": 0.006688963210702341
+     },
+     "sqlite": {
+      "precision": 1.0,
+      "recall": 0.8846153846153846,
+      "f1": 0.9387755102040817,
+      "support": 26,
+      "fpr": 0.0
+     },
+     "text": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 98,
+      "fpr": 0.0
+     },
+     "zip": {
+      "precision": 1.0,
+      "recall": 0.3793103448275862,
+      "f1": 0.55,
+      "support": 29,
+      "fpr": 0.0
+     }
+    },
+    "macro_fpr": 0.014761730018258704,
+    "confusion_matrix": [
+     [
+      32,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      108,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      3,
+      0,
+      0,
+      0,
+      23,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      98,
+      0
+     ],
+     [
+      17,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      11
+     ]
+    ],
+    "labels": [
+     "encrypted",
+     "executable",
+     "gzip",
+     "jpeg",
+     "png",
+     "sqlite",
+     "text",
+     "zip"
+    ]
+   },
+   "train_seconds": 1.53
+  },
+  "svm_rbf": {
+   "validation": {
+    "accuracy": 0.9042904290429042,
+    "macro_precision": 0.5595404595404596,
+    "macro_recall": 0.5409619643248242,
+    "macro_f1": 0.530625333570539,
+    "per_class": {
+     "encrypted": {
+      "precision": 0.5714285714285714,
+      "recall": 1.0,
+      "f1": 0.7272727272727273,
+      "support": 32,
+      "fpr": 0.08856088560885608
+     },
+     "executable": {
+      "precision": 0.9818181818181818,
+      "recall": 0.9908256880733946,
+      "f1": 0.9863013698630136,
+      "support": 109,
+      "fpr": 0.010309278350515464
+     },
+     "gzip": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0,
+      "fpr": 0.0
+     },
+     "jpeg": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5,
+      "fpr": 0.003355704697986577
+     },
+     "png": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 4,
+      "fpr": 0.0033444816053511705
+     },
+     "sqlite": {
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1": 0.96,
+      "support": 26,
+      "fpr": 0.0
+     },
+     "text": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 98,
+      "fpr": 0.0
+     },
+     "zip": {
+      "precision": 0.9230769230769231,
+      "recall": 0.41379310344827586,
+      "f1": 0.5714285714285714,
+      "support": 29,
+      "fpr": 0.0036496350364963502
+     }
+    },
+    "macro_fpr": 0.013652498162400706,
+    "confusion_matrix": [
+     [
+      32,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      108,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      2,
+      0,
+      0,
+      0,
+      24,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      98,
+      0
+     ],
+     [
+      15,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      12
+     ]
+    ],
+    "labels": [
+     "encrypted",
+     "executable",
+     "gzip",
+     "jpeg",
+     "png",
+     "sqlite",
+     "text",
+     "zip"
+    ]
+   },
+   "train_seconds": 0.95
+  },
+  "logistic_regression": {
+   "validation": {
+    "accuracy": 0.8976897689768977,
+    "macro_precision": 0.5456906978665157,
+    "macro_recall": 0.5418319421799334,
+    "macro_f1": 0.5300695052220084,
+    "per_class": {
+     "encrypted": {
+      "precision": 0.5818181818181818,
+      "recall": 1.0,
+      "f1": 0.735632183908046,
+      "support": 32,
+      "fpr": 0.08487084870848709
+     },
+     "executable": {
+      "precision": 0.9813084112149533,
+      "recall": 0.963302752293578,
+      "f1": 0.9722222222222222,
+      "support": 109,
+      "fpr": 0.010309278350515464
+     },
+     "gzip": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0,
+      "fpr": 0.0
+     },
+     "jpeg": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5,
+      "fpr": 0.0
+     },
+     "png": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 4,
+      "fpr": 0.006688963210702341
+     },
+     "sqlite": {
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1": 0.96,
+      "support": 26,
+      "fpr": 0.0
+     },
+     "text": {
+      "precision": 0.98989898989899,
+      "recall": 1.0,
+      "f1": 0.9949238578680203,
+      "support": 98,
+      "fpr": 0.004878048780487805
+     },
+     "zip": {
+      "precision": 0.8125,
+      "recall": 0.4482758620689655,
+      "f1": 0.5777777777777777,
+      "support": 29,
+      "fpr": 0.010948905109489052
+     }
+    },
+    "macro_fpr": 0.01471200551996022,
+    "confusion_matrix": [
+     [
+      32,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      105,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      2,
+      0,
+      0,
+      0,
+      24,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      98,
+      0
+     ],
+     [
+      15,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      13
+     ]
+    ],
+    "labels": [
+     "encrypted",
+     "executable",
+     "gzip",
+     "jpeg",
+     "png",
+     "sqlite",
+     "text",
+     "zip"
+    ]
+   },
+   "train_seconds": 0.47
+  }
+ },
+ "selected_test": {
+  "accuracy": 0.9545454545454546,
+  "macro_precision": 0.5997468754943838,
+  "macro_recall": 0.6021075581395349,
+  "macro_f1": 0.5993426848542704,
+  "per_class": {
+   "encrypted": {
+    "precision": 0.8367346938775511,
+    "recall": 1.0,
+    "f1": 0.9111111111111111,
+    "support": 41,
+    "fpr": 0.0326530612244898
+   },
+   "executable": {
+    "precision": 0.9612403100775194,
+    "recall": 1.0,
+    "f1": 0.9802371541501976,
+    "support": 124,
+    "fpr": 0.030864197530864196
+   },
+   "gzip": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 5,
+    "fpr": 0.0
+   },
+   "jpeg": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0,
+    "fpr": 0.0
+   },
+   "png": {
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1": 0.9333333333333333,
+    "support": 8,
+    "fpr": 0.0
+   },
+   "sqlite": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 20,
+    "fpr": 0.0
+   },
+   "text": {
+    "precision": 1.0,
+    "recall": 0.9418604651162791,
+    "f1": 0.9700598802395209,
+    "support": 86,
+    "fpr": 0.0
+   },
+   "zip": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 2,
+    "fpr": 0.0
+   }
+  },
+  "macro_fpr": 0.00793965734441925,
+  "confusion_matrix": [
+   [
+    41,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    124,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    20,
+    0,
+    0
+   ],
+   [
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    81,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "labels": [
+   "encrypted",
+   "executable",
+   "gzip",
+   "jpeg",
+   "png",
+   "sqlite",
+   "text",
+   "zip"
+  ],
+  "with_unknown_threshold": {
+   "threshold": 0.3,
+   "coverage": 1.0,
+   "accuracy_on_accepted": 0.9545454545454546
+  }
+ },
+ "all_models_test": {
+  "random_forest": {
+   "accuracy": 0.9615384615384616,
+   "macro_precision": 0.601639080829182,
+   "macro_recall": 0.5954215116279069,
+   "macro_f1": 0.5967515901307052,
+   "per_class": {
+    "encrypted": {
+     "precision": 0.8367346938775511,
+     "recall": 1.0,
+     "f1": 0.9111111111111111,
+     "support": 41,
+     "fpr": 0.0326530612244898
+    },
+    "executable": {
+     "precision": 0.9763779527559056,
+     "recall": 1.0,
+     "f1": 0.9880478087649402,
+     "support": 124,
+     "fpr": 0.018518518518518517
+    },
+    "gzip": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 5,
+     "fpr": 0.0
+    },
+    "jpeg": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0,
+     "fpr": 0.0
+    },
+    "png": {
+     "precision": 1.0,
+     "recall": 0.875,
+     "f1": 0.9333333333333333,
+     "support": 8,
+     "fpr": 0.0
+    },
+    "sqlite": {
+     "precision": 1.0,
+     "recall": 0.9,
+     "f1": 0.9473684210526315,
+     "support": 20,
+     "fpr": 0.0
+    },
+    "text": {
+     "precision": 1.0,
+     "recall": 0.9883720930232558,
+     "f1": 0.9941520467836257,
+     "support": 86,
+     "fpr": 0.0
+    },
+    "zip": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 2,
+     "fpr": 0.0
+    }
+   },
+   "macro_fpr": 0.0063964474678760395,
+   "confusion_matrix": [
+    [
+     41,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     124,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0,
+     18,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     85,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "encrypted",
+    "executable",
+    "gzip",
+    "jpeg",
+    "png",
+    "sqlite",
+    "text",
+    "zip"
+   ]
+  },
+  "svm_rbf": {
+   "accuracy": 0.9545454545454546,
+   "macro_precision": 0.5997468754943838,
+   "macro_recall": 0.6021075581395349,
+   "macro_f1": 0.5993426848542704,
+   "per_class": {
+    "encrypted": {
+     "precision": 0.8367346938775511,
+     "recall": 1.0,
+     "f1": 0.9111111111111111,
+     "support": 41,
+     "fpr": 0.0326530612244898
+    },
+    "executable": {
+     "precision": 0.9612403100775194,
+     "recall": 1.0,
+     "f1": 0.9802371541501976,
+     "support": 124,
+     "fpr": 0.030864197530864196
+    },
+    "gzip": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 5,
+     "fpr": 0.0
+    },
+    "jpeg": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0,
+     "fpr": 0.0
+    },
+    "png": {
+     "precision": 1.0,
+     "recall": 0.875,
+     "f1": 0.9333333333333333,
+     "support": 8,
+     "fpr": 0.0
+    },
+    "sqlite": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 20,
+     "fpr": 0.0
+    },
+    "text": {
+     "precision": 1.0,
+     "recall": 0.9418604651162791,
+     "f1": 0.9700598802395209,
+     "support": 86,
+     "fpr": 0.0
+    },
+    "zip": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 2,
+     "fpr": 0.0
+    }
+   },
+   "macro_fpr": 0.00793965734441925,
+   "confusion_matrix": [
+    [
+     41,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     124,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0,
+     7,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     20,
+     0,
+     0
+    ],
+    [
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     81,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "encrypted",
+    "executable",
+    "gzip",
+    "jpeg",
+    "png",
+    "sqlite",
+    "text",
+    "zip"
+   ]
+  },
+  "logistic_regression": {
+   "accuracy": 0.9265734265734266,
+   "macro_precision": 0.5228158457058713,
+   "macro_recall": 0.5778308144109198,
+   "macro_f1": 0.5463162702565875,
+   "per_class": {
+    "encrypted": {
+     "precision": 0.7843137254901961,
+     "recall": 0.975609756097561,
+     "f1": 0.8695652173913043,
+     "support": 41,
+     "fpr": 0.044897959183673466
+    },
+    "executable": {
+     "precision": 0.9831932773109243,
+     "recall": 0.9435483870967742,
+     "f1": 0.9629629629629629,
+     "support": 124,
+     "fpr": 0.012345679012345678
+    },
+    "gzip": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 5,
+     "fpr": 0.0
+    },
+    "jpeg": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 0,
+     "fpr": 0.0
+    },
+    "png": {
+     "precision": 0.5454545454545454,
+     "recall": 0.75,
+     "f1": 0.631578947368421,
+     "support": 8,
+     "fpr": 0.017985611510791366
+    },
+    "sqlite": {
+     "precision": 0.8695652173913043,
+     "recall": 1.0,
+     "f1": 0.9302325581395349,
+     "support": 20,
+     "fpr": 0.011278195488721804
+    },
+    "text": {
+     "precision": 1.0,
+     "recall": 0.9534883720930233,
+     "f1": 0.9761904761904762,
+     "support": 86,
+     "fpr": 0.0
+    },
+    "zip": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 2,
+     "fpr": 0.0
+    }
+   },
+   "macro_fpr": 0.01081343064944154,
+   "confusion_matrix": [
+    [
+     40,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     117,
+     0,
+     0,
+     2,
+     3,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     6,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     20,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     82,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "encrypted",
+    "executable",
+    "gzip",
+    "jpeg",
+    "png",
+    "sqlite",
+    "text",
+    "zip"
+   ]
+  }
+ },
+ "ood_unknown_test": {
+  "n_blocks": 340,
+  "types": [
+   ".bin",
+   ".mo",
+   ".npy",
+   ".otf",
+   ".pkl",
+   ".pyc",
+   ".ttf",
+   ".woff",
+   ".woff2"
+  ],
+  "rejected_as_unknown": 0.0
+ },
+ "train_total_seconds": 38.4,
+ "caveat": "Compressed (zip/png/jpeg/gzip) and encrypted blocks are intrinsically hard to separate; see confusion matrix."
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="cornerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00C878" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#008F55" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g fill="none" stroke="#008F55" stroke-linecap="round" stroke-linejoin="round" opacity="0.35">
+    <!-- Corner L bracket -->
+    <path d="M4,24 L4,4 L24,4" stroke-width="1.8"/>
+    <!-- Circuit branch -->
+    <path d="M4,14 L14,14 L20,20 L36,20" stroke-width="1.2"/>
+    <path d="M14,4 L14,10 L20,16 L20,32" stroke-width="1.2"/>
+  </g>
+  <!-- Glowing nodes -->
+  <circle cx="36" cy="20" r="4" fill="url(#cornerGlow)" opacity="0.7"/>
+  <circle cx="36" cy="20" r="1.8" fill="#00C878"/>
+  <circle cx="20" cy="32" r="4" fill="url(#cornerGlow)" opacity="0.7"/>
+  <circle cx="20" cy="32" r="1.8" fill="#00C878"/>
+</svg>

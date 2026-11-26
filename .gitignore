@@ -1,0 +1,28 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+
+# Local databases and data
+data/
+tmp_validation/
+*.db
+*.sqlite
+*.sqlite3
+
+# Forensic evidence images
+*.dd
+*.dd.bz2
+*.raw
+*.img
+# Local backups and generated archives
+frontend_backup_before_bitloom/
+BITLOOM_Final_Project.zip
+sample_data/
+
+# Local runtime files
+instance/
+.pytest_cache/
