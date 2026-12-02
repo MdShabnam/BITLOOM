@@ -14,7 +14,10 @@ def _load_env():
 
 
 _load_env()
-DATA_DIR = os.environ.get("FORENSIC_DATA_DIR", os.path.join(ROOT, "data"))
+DATA_DIR = os.environ.get("FORENSIC_DATA_DIR") or (
+    "/tmp/bitloom-data" if os.environ.get("VERCEL") == "1"
+    else os.path.join(ROOT, "data")
+)
 DB_PATH = os.environ.get("FORENSIC_DB", os.path.join(DATA_DIR, "forensics.db"))
 EVIDENCE_DIR = os.path.join(DATA_DIR, "evidence")
 RECOVERY_DIR = os.path.join(DATA_DIR, "recovered")
